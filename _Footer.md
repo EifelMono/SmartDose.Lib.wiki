@@ -1,1 +1,1 @@
-Foooter
+SmartDose.Lib Core to build Linq over Wcf
