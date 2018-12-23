@@ -33,5 +33,5 @@ using (var serviceClient = new ServiceClientMasterData100000(endPoint))
 ## The ServiceClient contains 
 
 * The real Wcf Client **Client**
-* Callbacks fromt the Clint **On....**
+* Callbacks fromt the Clint callbacks with **On** as prefix
 * Exception handel Client calls
