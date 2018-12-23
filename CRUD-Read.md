@@ -21,12 +21,16 @@ see later in this document
 ```csharp
 serviceClient. ... .ExecFirstOrDefault()
 serviceClient. ... .ExecFirstOrDefaultAsync()
-serviceClient. ... .ExecCountAsync()
 ```
 ### Execute with List&lt;Model&gt; as result
 ```csharp
 serviceClient. ... .ExecuteToList()
 serviceClient. ... .ExecuteToListAsync()
+```
+### Execute with Count as result
+```csharp
+serviceClient. ... .ExecCountDefault()
+serviceClient. ... .ExecCountAsync()
 ```
 
 ### ServiceResult 
