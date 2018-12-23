@@ -1,6 +1,6 @@
 # Read
 
-## Filter, Sort, Paging
+## Where, OrderBy, Paging
 ```csharp
 serviceClient. ... .Where(where function)
 serviceClient. ... .OrderBy(orderby function)
