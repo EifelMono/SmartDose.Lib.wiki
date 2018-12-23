@@ -14,4 +14,5 @@ SmartDose.Lib
     * ExecFirstOrDefault
     * ExecToList
     * ExecCount
+  * Samples
 * Update
