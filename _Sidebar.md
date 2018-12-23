@@ -5,7 +5,7 @@ SmartDose.Lib
   * Model<Model>.CRUD<br>
 * Create
 * Delete
-* Read
+* [Read](https://github.com/EifelMono/SmartDose.Lib/wiki/CRUD-Read)
   * Where
   * OrderBy
   * Select 
