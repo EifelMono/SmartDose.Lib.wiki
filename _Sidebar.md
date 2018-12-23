@@ -2,8 +2,8 @@ SmartDose.Lib
 * [ServiceClient](https://github.com/EifelMono/SmartDose.Lib/wiki/ServiceClient)
 
 * [CRUD action](https://github.com/EifelMono/SmartDose.Lib/wiki/CRUD-action)
-  * ModelCRUD<Model>
-  * Model<Model>.CRUD
+  * ModelCRUD&lt;Model&gt;
+  * Model&lt;Model&gt;.CRUD
 * Create
 * Delete
 * [Read](https://github.com/EifelMono/SmartDose.Lib/wiki/CRUD-Read)
