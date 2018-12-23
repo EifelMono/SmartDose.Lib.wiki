@@ -1,6 +1,6 @@
 Create a ServiceClient
 * ServiceClient
-* CRUD action<br>
+* [CRUD action](https://github.com/EifelMono/SmartDose.Lib/wiki/CRUD-action)
   * ModelCRUD<Model><br>
   * Model<Model>.CRUD<br>
 * Create
