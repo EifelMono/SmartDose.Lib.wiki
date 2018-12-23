@@ -1,4 +1,4 @@
-Create a ServiceClient
+SmartDose.Lib
 * [ServiceClient](https://github.com/EifelMono/SmartDose.Lib/wiki/ServiceClient)
 * [CRUD action](https://github.com/EifelMono/SmartDose.Lib/wiki/CRUD-action)
   * ModelCRUD<Model><br>
