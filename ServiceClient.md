@@ -30,7 +30,8 @@ using (var serviceClient = new ServiceClientMasterData100000(endPoint))
 }
 ```
 
-The ServiceClient contains 
+## The ServiceClient contains 
+
 * The real Wcf Client
   * Client
 * Callbacks
