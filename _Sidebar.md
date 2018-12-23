@@ -1,2 +1,4 @@
 Create a ServiceClient
-* Choose a model with CRUD action
+* CRUD action
+** ModelCRUD<Model>
+** Model<Model>.CRUCD
