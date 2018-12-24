@@ -17,6 +17,7 @@ serviceClient.Model<Model>().Update()
 ```
 
 ## Flag DebugInfo
+Return the SQL information in the Debug ServiceResult Debug property
 
 ### For **all** CRUD request's
 ```csharp
@@ -27,4 +28,8 @@ ModelBuilder.DebugInfoAll(on: true/false)
 ```csharp
 serviceClient.Model...DebugInfo(debugInfo: true/false)
 ```
-
+## Flag TableOnly
+Notifies the server to use the table only without the dependency tables.
+```csharp
+serviceClient.Model...TableOnly(tabelOnly: true/false)
+```
