@@ -1,11 +1,11 @@
 SmartDose.Lib
 * [ServiceClient](https://github.com/EifelMono/SmartDose.Lib/wiki/ServiceClient)
 * [ServiceResult](https://github.com/EifelMono/SmartDose.Lib/wiki/ServiceResult)
-* [CRUD](https://github.com/EifelMono/SmartDose.Lib/wiki/CRUD-action)
+* [CRUD](https://github.com/EifelMono/SmartDose.Lib/wiki/CRUD-model)
   * ModelCRUD&lt;Model&gt;
   * Model&lt;Model&gt;.CRUD
   * Flags
-* CRUD
+* CRUD-Actions
   * **C**reate
   * **D**elete
   * [**R**ead](https://github.com/EifelMono/SmartDose.Lib/wiki/CRUD-Read)
