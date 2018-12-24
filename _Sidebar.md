@@ -8,9 +8,10 @@ SmartDose.Lib
 * CRUD-Actions
   * **C**reate
   * [**R**ead](https://github.com/EifelMono/SmartDose.Lib/wiki/CRUD-Read)
-    * Where, OrderBy,Select 
-    * Paging
-    * ExecFirstOrDefault, ExecToList,ExecCount
-  * [Samples](https://github.com/EifelMono/SmartDose.Lib/wiki/Read-Samples)
+    * Filter
+      * Where, OrderBy, Select, Paging
+    * Execute
+      * ExecFirstOrDefault, ExecToList,ExecCount
+    * [Samples](https://github.com/EifelMono/SmartDose.Lib/wiki/Read-Samples)
   * **U**pdate
   * **D**elete
