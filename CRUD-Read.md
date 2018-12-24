@@ -1,6 +1,7 @@
 # Read
 
-## Where, OrderBy, Paging
+## Filter
+###  Where, OrderBy, Paging
 ```csharp
 serviceClient. ... .Where(where function)
 serviceClient. ... .OrderBy(orderby function)
@@ -8,7 +9,7 @@ serviceClient. ... .OrderByDescending(orderbydescending function)
 serviceClient. ... .Paging(page: 2, pageSize: 10)
 ```
 
-## Select 
+###  Select 
 ```csharp
 serviceClient. ... .Where(select function)
 ```
