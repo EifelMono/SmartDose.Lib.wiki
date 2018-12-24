@@ -16,7 +16,7 @@ serviceClient.Model<Model>().Read()
 serviceClient.Model<Model>().Update()
 ```
 
-## Flag
+## Flag DebugInfo
 
 ### For **all** CRUD request's
 ```csharp
@@ -27,3 +27,4 @@ ModelBuilder.DebugInfoAll(on: true/false)
 ```csharp
 serviceClient.Model...DebugInfo(debugInfo: true/false)
 ```
+
