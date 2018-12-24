@@ -7,10 +7,10 @@ SmartDose.Lib
   * Flags
 * CRUD-Actions
   * **C**reate
-  * **D**elete
   * [**R**ead](https://github.com/EifelMono/SmartDose.Lib/wiki/CRUD-Read)
     * Where, OrderBy,Select 
     * Paging
     * ExecFirstOrDefault, ExecToList,ExecCount
   * [Samples](https://github.com/EifelMono/SmartDose.Lib/wiki/Read-Samples)
-* **U**pdate
+  * **U**pdate
+  * **D**elete
