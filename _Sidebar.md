@@ -4,6 +4,7 @@ SmartDose.Lib
 * [CRUD action](https://github.com/EifelMono/SmartDose.Lib/wiki/CRUD-action)
   * ModelCRUD&lt;Model&gt;
   * Model&lt;Model&gt;.CRUD
+  * Flags
 * Create
 * Delete
 * [Read](https://github.com/EifelMono/SmartDose.Lib/wiki/CRUD-Read)
