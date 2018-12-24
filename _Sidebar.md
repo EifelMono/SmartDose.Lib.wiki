@@ -16,5 +16,5 @@ SmartDose.Lib
     * ExecFirstOrDefault
     * ExecToList
     * ExecCount
-  * Samples
+  * [Samples](https://github.com/EifelMono/SmartDose.Lib/wiki/Read-Samples)
 * Update
