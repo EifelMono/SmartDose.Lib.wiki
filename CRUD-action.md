@@ -17,7 +17,7 @@ serviceClient.Model<Model>().Update()
 ```
 
 ## Flag DebugInfo
-Return the SQL information in the Debug ServiceResult Debug property
+Return the SQL information in the ServiceResult.Debug property
 
 ### For **all** CRUD request's
 ```csharp
