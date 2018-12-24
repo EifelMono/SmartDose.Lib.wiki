@@ -1,1 +1,1 @@
-SmartDose.Lib Core to build Linq over Wcf
+SmartDose.Lib CRUD to build Linq over Wcf
