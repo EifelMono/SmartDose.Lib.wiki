@@ -1,6 +1,6 @@
 # CRUD Model selection
 
-## Choose the model with a CRUD action
+## Choose the model for a CRUD action
 
 ```csharp
 serviceClient.ModelCreate<Model>()
